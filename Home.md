@@ -3,7 +3,7 @@ Name: Dixon Tirtayadi (dixontir)
 
 For the final project, I will be doing the classification of 555 species of birds (Kaggle Competition). 
 
-All of the code that I ran to train the network will run on Google Colab. Note that since Google Colab has GPU limits, I created multiple accounts to be able to train and experiments with the networks that I chose. Note that most of the code will come from the PyTorch tutorial, the bulk of the time that I spent on this project is researching around networks and thinking about how I choose the networks, experimenting with different networks and parameters, etc. I wrote a code for grabbing a validation set and testing the validation accuracy but decided to not to use it at the end but I leave it. 
+All of the code that I ran to train the network will run on Google Colab. Note that since Google Colab has GPU limits, I created multiple accounts to be able to train and experiments with the networks that I chose. Note that most of the code will come from the PyTorch tutorial, the bulk of the time that I spent on this project is researching around networks and thinking about how I choose the networks, experimenting with different networks and parameters, etc. I wrote a code for grabbing a validation set and testing the validation accuracy but decided to not to use it at the end but I leave it. There are also other codes that I need to make like downloading the dataset to the right location, plotting, etc.
 
 # Getting the dataset
 
