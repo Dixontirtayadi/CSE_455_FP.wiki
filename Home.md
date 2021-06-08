@@ -25,7 +25,7 @@ The next networks that I try is DenseNet201 which is a variant of resnet also. B
 
 # Training networks
 
-Since we will be using these pretrained networks and do a transfer learning, we need to change the output to match our 555. Each networks have a different way of changing the last fully connected output but mostly I print out the parameters, see the connected output in_features, and replace it with the nn.Linear with the same in_features but 555 output features. With all of the networks, I will be using a scheduler for the learning rate which will lower the learning rate. I will be monitoring the loss and when the loss have reached a point where it does not really decrease, I lower the learning rate. 
+Since we will be using these pretrained networks and do a transfer learning, we need to change the output to match our 555. Each networks have a different way of changing the last fully connected output but mostly I print out the parameters, see the connected output in_features, and replace it with the nn.Linear with the same in_features but 555 output features. With all of the networks, I will be using a scheduler for the learning rate which will lower the learning rate. I will be monitoring the loss and when the loss have reached a point where it does not really decrease, I lower the learning rate. We will see the same trend that by lowering the learning rate we see a drop in loss. 
 
 The first networks that I trained on was the resnext101. After training it on he 128x128 images, it reached around 76% accuracy. Here is loss plot:
 
