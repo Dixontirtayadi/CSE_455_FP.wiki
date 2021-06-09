@@ -1,4 +1,4 @@
-# CSE 455 Spring 2020 Final Project
+# CSE 455 Computer Vision Spring 2021 Final Project
 Name: Dixon Tirtayadi (dixontir)
 
 For the final project, I will be doing the classification of 555 species of birds [(Kaggle Competition)](https://www.kaggle.com/c/birds21sp/)  . 
