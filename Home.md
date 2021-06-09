@@ -43,7 +43,7 @@ The densenet and resnext performs really close to each other. ResNext achieve an
 
 ![](https://homes.cs.washington.edu/~dixontir/Chaning%20Batch%20Size.png)
 
-Testing on Kaggle, the model achieve a public score of ... %. 
+Testing on Kaggle, the model achieve a public score of 84.4%, which is down from the 84.8%, but it might be because of the subset it picked.  
 
 # Overall
 
